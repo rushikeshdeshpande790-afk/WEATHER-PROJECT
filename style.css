@@ -1,0 +1,148 @@
+* {
+    padding: 0%;
+    margin: 0%;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #546474;
+    color: #333;
+}
+
+.main_page {
+    text-align: center;
+    margin: 0 auto;
+    padding: 20px;
+    max-width: 600px;
+    justify-items: center;
+    align-items: center;
+}
+
+h2 {
+    font-size: 2em;
+}
+
+input[type="text"] {
+    padding: 10px;
+    width: 200px;
+    margin: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+.info {
+    margin-top: 20px;
+}
+
+footer {
+    margin-top: 50px;
+    text-align: center;
+    color: #666;
+}
+
+.logo {
+    width: 600px;
+    height: 700px;
+    /* border: 2px solid red; */
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo h2 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-decoration: underline;
+    color: greenyellow
+}
+
+.logo input {
+    width: 300px;
+    height: 40px;
+    background-color: transparent;
+    border: none;
+    border-bottom: 2px solid black;
+    margin-top: 20px;
+}
+
+.info {
+    width: 400px;
+    height: 300px;
+    /* border: 2px solid yellow; */
+    border-radius: 5px;
+    margin-top: 30px;
+    text-align: center;
+    align-items: center;
+    margin-left: 100px;
+}
+
+.menu img {
+    width: 200px;
+    animation: menu 7s linear infinite;
+    justify-content: center;
+}
+
+.menu {
+    /* width: 100%; */
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: absolute;
+    bottom: 0%;
+}
+
+@keyframes menu {
+    0% {
+        transform: translateY(0);
+        opacity: 0;
+    }
+
+    50% {
+
+        opacity: 1;
+    }
+
+    70% {
+
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-80vh);
+        opacity: 0;
+    }
+
+}
+
+.menu img:nth-child(1) {
+    animation-delay: 0.5s;
+}
+
+.menu img:nth-child(2) {
+    animation-delay: 3s;
+}
+
+.menu img:nth-child(2) {
+    animation-delay: 1s;
+}
+
+.menu img:nth-child(4) {
+    animation-delay: 2s;
+}
+
+.menu img:nth-child(5) {
+    animation-delay: 3s;
+}
+
+.menu img:nth-child(6) {
+    animation-delay: 3s;
+}
